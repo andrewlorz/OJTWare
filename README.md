@@ -1,6 +1,6 @@
 <div align="center">
 <h1>OJT-Ware, the best universal script for OJT's interns</h1>
-<h1>Features</h1>
+<h2>Features popular scripts like Cobalt and Dex along with an original Remote Abuser</h2>
 </div>
 
 ### thx for the idea/help [vaehz](https://www.youtube.com/@vaehz) and inspiration [saltandchicken](https://www.roblox.com/users/858655930/profile), the one and only OJT
