@@ -7,6 +7,7 @@
 
 > [!WARNING]
 > its super crude, atleast stuff rotates :shipit:
+> COMPLETELY open source, so careful with people sending you malicious copies
 
 > [!NOTE]
 > this is my first "gui" i cant rlly make my own scripts except for stuff in like brainrot games
