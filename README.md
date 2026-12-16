@@ -17,8 +17,9 @@
 
 ## Releases & Changelog
 
-- **Script Downloads:** Available in the **Releases** tab
+- **Script Downloads:** Available as a [loadstring](https://raw.githubusercontent.com/andrewlorz/OJTWare/refs/heads/main/menusource.lua) or [Lua source code](https://raw.githubusercontent.com/andrewlorz/OJTWare/refs/heads/main/menusource.lua)
 - **Version History:** [View Changelog](./changelogs.md)
+- **Remote Abuser** Tutorial on how to edit the OJT remote abuser [here](https://github.com/andrewlorz/OJTWare/blob/main/ojtremoteabuseGUIDE.md)
 
 ## Screenshots
 
