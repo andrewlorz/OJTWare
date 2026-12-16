@@ -178,7 +178,7 @@ local function C_11()
 local script = G2L["11"];
 	local button = script.Parent
 	button.MouseButton1Click:Connect(function()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/hypotisctic/ojteyesonlycuddy/refs/heads/main/source.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTWare/refs/heads/main/source.lua"))()
 		button.Parent:Destroy()
 	end)
 end;
