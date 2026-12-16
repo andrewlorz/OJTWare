@@ -65,7 +65,8 @@ it should look like this once executed if done right
 ---
 custom button
 
-<img width="925" height="208" alt="image" src="https://github.com/user-attachments/assets/c7b6b71a-5b83-4c69-a946-7bb0d4b0f6db" />
+<img width="925" height="208" alt="image" src="<img width="925" height="208" alt="626103322-c7b6b71a-5b83-4c69-a946-7bb0d4b0f6db" src="https://github.com/user-attachments/assets/507b9ba1-5604-4f7f-b6cb-ad281010e9d7" />
+" />
 
 custom toggle
 
