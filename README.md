@@ -27,7 +27,7 @@
 
 <img width="585" height="306" alt="Confirmation Menu" src="https://github.com/user-attachments/assets/a3c7e31e-ad30-421e-b515-5e60098781d3" />
 
-**Desktop View (windows 11)**
+**Desktop View (Windows 11 using Velocity Executor)**
 
 <img width="585" height="304" alt="Desktop Screenshot" src="https://github.com/user-attachments/assets/0e1be9f9-d399-452c-9693-edccfd311e17" />
 
