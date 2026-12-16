@@ -37,4 +37,4 @@
 ## Acknowledgments
 
 - **Concept & Support:** [vaehz](https://www.youtube.com/@vaehz)
-- **Inspiration:** [saltandchicken](https://www.roblox.com/users/858655930/profile)
+- **Inspiration:** [saltandchicken](https://www.roblox.com/users/858655930/profile), a.k.a. OJT
