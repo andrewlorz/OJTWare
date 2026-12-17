@@ -202,7 +202,7 @@ G2L["17"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["17"]["RichText"] = true;
 G2L["17"]["Size"] = UDim2.new(0.27717, 0, 0.08772, 0);
 G2L["17"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["17"]["Text"] = [[version 1.4]];
+G2L["17"]["Text"] = [[version 1.5]];
 G2L["17"]["Name"] = [[version]];
 G2L["17"]["Position"] = UDim2.new(0.72137, 0, 0.96471, 0);
 
@@ -309,7 +309,7 @@ G2L["22"]["AspectRatio"] = 2.36988;
 G2L["22"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
 
 
--- StarterGui.OJTWare.mainframe.2016
+-- StarterGui.OJTWare.mainframe.ojtenginegui
 G2L["23"] = Instance.new("TextButton", G2L["4"]);
 G2L["23"]["TextWrapped"] = true;
 G2L["23"]["RichText"] = true;
@@ -322,17 +322,17 @@ G2L["23"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["23"]["FontFace"] = Font.new([[rbxasset://fonts/families/Roboto.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["23"]["Size"] = UDim2.new(0.21739, 0, 0.12281, 0);
 G2L["23"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["23"]["Text"] = [[2016]];
-G2L["23"]["Name"] = [[2016]];
+G2L["23"]["Text"] = [[OJT-Engine]];
+G2L["23"]["Name"] = [[ojtenginegui]];
 G2L["23"]["Position"] = UDim2.new(0.23, 0, 0.52105, 0);
 
 
--- StarterGui.OJTWare.mainframe.2016.LocalScript
+-- StarterGui.OJTWare.mainframe.ojtenginegui.LocalScript
 G2L["24"] = Instance.new("LocalScript", G2L["23"]);
 
 
 
--- StarterGui.OJTWare.mainframe.2016.UIAspectRatioConstraint
+-- StarterGui.OJTWare.mainframe.ojtenginegui.UIAspectRatioConstraint
 G2L["25"] = Instance.new("UIAspectRatioConstraint", G2L["23"]);
 G2L["25"]["AspectRatio"] = 2.36988;
 G2L["25"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
@@ -909,268 +909,255 @@ G2L["6a"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
 -- StarterGui.OJTWare.buttonscript
 local function C_2()
 local script = G2L["2"];
-	local TweenService = game:GetService("TweenService")
-	local Frame = script.Parent.mainframe
-	local Button = script.Parent.actualbutton
-	local openSize = Frame.Size
-	local closedSize = UDim2.new(openSize.X.Scale, 0, openSize.Y.Scale, 0)
-	local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
-	
-	Frame.Size = closedSize
-	Frame.Visible = false
-	
-	Button.MouseButton1Click:Connect(function()
-		if Frame.Visible then
-			local tween = TweenService:Create(Frame, tweenInfo, {Size = closedSize})
-			tween:Play()
-			tween.Completed:Wait()
-			Frame.Visible = false
-		else
-			Frame.Size = closedSize
-			Frame.Visible = true
-			TweenService:Create(Frame, tweenInfo, {Size = openSize}):Play()
-		end
-	end)
-	
+    local TweenService = game:GetService("TweenService")
+    local Frame = script.Parent.mainframe
+    local Button = script.Parent.actualbutton
+    local openSize = Frame.Size
+    local closedSize = UDim2.new(openSize.X.Scale, 0, openSize.Y.Scale, 0)
+    local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+    
+    Frame.Size = closedSize
+    Frame.Visible = false
+    
+    Button.MouseButton1Click:Connect(function()
+        if Frame.Visible then
+            local tween = TweenService:Create(Frame, tweenInfo, {Size = closedSize})
+            tween:Play()
+            tween.Completed:Wait()
+            Frame.Visible = false
+        else
+            Frame.Size = closedSize
+            Frame.Visible = true
+            TweenService:Create(Frame, tweenInfo, {Size = openSize}):Play()
+        end
+    end)
+    
 end;
 task.spawn(C_2);
 -- StarterGui.OJTWare.hidescript
 local function C_3()
 local script = G2L["3"];
-	local TweenService = game:GetService("TweenService")
-	local Frame = script.Parent.actualbutton
-	local Button = script.Parent.hidegui
-	local openSize = Frame.Size
-	local closedSize = UDim2.new(openSize.X.Scale, 0, openSize.Y.Scale, 0)
-	local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
-	
-	Frame.Size = closedSize
-	Frame.Visible = true
-	
-	Button.MouseButton1Click:Connect(function()
-		if Frame.Visible then
-			local tween = TweenService:Create(Frame, tweenInfo, {Size = closedSize})
-			tween:Play()
-			tween.Completed:Wait()
-			Frame.Visible = false
-		else
-			Frame.Size = closedSize
-			Frame.Visible = true
-			TweenService:Create(Frame, tweenInfo, {Size = openSize}):Play()
-		end
-	end)
-	
+    local TweenService = game:GetService("TweenService")
+    local Frame = script.Parent.actualbutton
+    local Button = script.Parent.hidegui
+    local openSize = Frame.Size
+    local closedSize = UDim2.new(openSize.X.Scale, 0, openSize.Y.Scale, 0)
+    local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+    
+    Frame.Size = closedSize
+    Frame.Visible = true
+    
+    Button.MouseButton1Click:Connect(function()
+        if Frame.Visible then
+            local tween = TweenService:Create(Frame, tweenInfo, {Size = closedSize})
+            tween:Play()
+            tween.Completed:Wait()
+            Frame.Visible = false
+        else
+            Frame.Size = closedSize
+            Frame.Visible = true
+            TweenService:Create(Frame, tweenInfo, {Size = openSize}):Play()
+        end
+    end)
+    
 end;
 task.spawn(C_3);
 -- StarterGui.OJTWare.mainframe.hideremoteabuse
 local function C_5()
 local script = G2L["5"];
-	local TweenService = game:GetService("TweenService")
-	local Frame = script.Parent.ojtremoteabuse
-	local Button = script.Parent.remoteabusebutton
-	local openSize = Frame.Size
-	local closedSize = UDim2.new(openSize.X.Scale, 0, openSize.Y.Scale, 0)
-	local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
-	
-	Frame.Size = closedSize
-	Frame.Visible = false
-	
-	Button.MouseButton1Click:Connect(function()
-		if Frame.Visible then
-			local tween = TweenService:Create(Frame, tweenInfo, {Size = closedSize})
-			tween:Play()
-			tween.Completed:Wait()
-			Frame.Visible = false
-		else
-			Frame.Size = closedSize
-			Frame.Visible = true
-			TweenService:Create(Frame, tweenInfo, {Size = openSize}):Play()
-		end
-	end)
-	
+    local TweenService = game:GetService("TweenService")
+    local Frame = script.Parent.ojtremoteabuse
+    local Button = script.Parent.remoteabusebutton
+    local openSize = Frame.Size
+    local closedSize = UDim2.new(openSize.X.Scale, 0, openSize.Y.Scale, 0)
+    local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+    
+    Frame.Size = closedSize
+    Frame.Visible = false
+    
+    Button.MouseButton1Click:Connect(function()
+        if Frame.Visible then
+            local tween = TweenService:Create(Frame, tweenInfo, {Size = closedSize})
+            tween:Play()
+            tween.Completed:Wait()
+            Frame.Visible = false
+        else
+            Frame.Size = closedSize
+            Frame.Visible = true
+            TweenService:Create(Frame, tweenInfo, {Size = openSize}):Play()
+        end
+    end)
+    
 end;
 task.spawn(C_5);
 -- StarterGui.OJTWare.mainframe.namelessadmin.LocalScript
 local function C_7()
 local script = G2L["7"];
-	local test = script.Parent
-	local frame = test.Parent
-	
-	test.MouseButton1Click:Connect(function()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/ltseverydayyou/Nameless-Admin/main/Source.lua"))()
-	end)
+    local test = script.Parent
+    local frame = test.Parent
+    
+    test.MouseButton1Click:Connect(function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/ltseverydayyou/Nameless-Admin/main/Source.lua"))()
+    end)
 end;
 task.spawn(C_7);
 -- StarterGui.OJTWare.mainframe.cobalt.LocalScript
 local function C_a()
 local script = G2L["a"];
-	local test = script.Parent
-	local frame = test.Parent
-	
-	test.MouseButton1Click:Connect(function()
-		loadstring(game:HttpGet("https://pastebin.com/raw/rwuj1KWh"))()
-	end)
+    local test = script.Parent
+    local frame = test.Parent
+    
+    test.MouseButton1Click:Connect(function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/rwuj1KWh"))()
+    end)
 end;
 task.spawn(C_a);
 -- StarterGui.OJTWare.mainframe.dex.LocalScript
 local function C_15()
 local script = G2L["15"];
-	local test = script.Parent
-	local frame = test.Parent
-	
-	test.MouseButton1Click:Connect(function()
-		loadstring(game:HttpGet("https://gist.githubusercontent.com/BROgenesis/958c1fee7d8ad100da7f7d020d5d67f3/raw/8dc95caca1b46aa9f4d9dd2433f6be3d9bc69e45/Dex++"))()
-	end)
+    local test = script.Parent
+    local frame = test.Parent
+    
+    test.MouseButton1Click:Connect(function()
+        loadstring(game:HttpGet("https://gist.githubusercontent.com/BROgenesis/958c1fee7d8ad100da7f7d020d5d67f3/raw/8dc95caca1b46aa9f4d9dd2433f6be3d9bc69e45/Dex++"))()
+    end)
 end;
 task.spawn(C_15);
 -- StarterGui.OJTWare.mainframe.ImageLabel.LocalScript
 local function C_19()
 local script = G2L["19"];
-	local frame = script.Parent
-	local tweenService = game:GetService ("TweenService")
-	
-	local info = TweenInfo.new(5, Enum.EasingStyle.Linear, Enum.EasingDirection.Out, -1, false, 0)
-	
-	tweenService:Create(frame, info, {Rotation = -360}) :Play()
+    local frame = script.Parent
+    local tweenService = game:GetService ("TweenService")
+    
+    local info = TweenInfo.new(5, Enum.EasingStyle.Linear, Enum.EasingDirection.Out, -1, false, 0)
+    
+    tweenService:Create(frame, info, {Rotation = -360}) :Play()
 end;
 task.spawn(C_19);
 -- StarterGui.OJTWare.mainframe.scriptsearch.LocalScript
 local function C_1e()
 local script = G2L["1e"];
-	local test = script.Parent
-	local frame = test.Parent
-	
-	test.MouseButton1Click:Connect(function()
-		loadstring(game:HttpGet("https://pastebin.com/raw/9dkYNWDT"))()
-	end)
+    local test = script.Parent
+    local frame = test.Parent
+    
+    test.MouseButton1Click:Connect(function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/9dkYNWDT"))()
+    end)
 end;
 task.spawn(C_1e);
 -- StarterGui.OJTWare.mainframe.dual ultima rig.LocalScript
 local function C_21()
 local script = G2L["21"];
-	local test = script.Parent
-	local frame = test.Parent
-	
-	test.MouseButton1Click:Connect(function()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/BloxinStud10/24-Hours/refs/heads/main/Obfuscations/DualSolarisV2.luau"))()
-	end)
+    local test = script.Parent
+    local frame = test.Parent
+    
+    test.MouseButton1Click:Connect(function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/BloxinStud10/24-Hours/refs/heads/main/Obfuscations/DualSolarisV2.luau"))()
+    end)
 end;
 task.spawn(C_21);
--- StarterGui.OJTWare.mainframe.2016.LocalScript
+-- StarterGui.OJTWare.mainframe.ojtenginegui.LocalScript
 local function C_24()
 local script = G2L["24"];
-	local test = script.Parent
-	local frame = test.Parent
-	
-	test.MouseButton1Click:Connect(function()
-			-- if you are on mobile this MIGHT not work (it's not tested on mobile)
-		-- if this breaks on some games please tell me what games they break on
-	
-		getgenv().Config2016 = ({
-			OldConsole = true,
-			OldGraphics = true,
-			OldPlayerList = true,
-			OldBubbleChat = true,
-	
-			ReplaceAgeGroupMessage = true,
-			HideVoiceChatButton = false,
-		})
-	
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/lxte/projects/refs/heads/main/UI/Core2016/Source.luau"))()
-	end)
+    local test = script.Parent
+    local frame = test.Parent
+    
+    test.MouseButton1Click:Connect(function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/andrewlorz/OJTEngine/refs/heads/main/ojtenginegui.lua"))()
+    end)
 end;
 task.spawn(C_24);
 -- StarterGui.OJTWare.mainframe.ojtremoteabuse.toggle1.TextButton.LocalScript
 local function C_3a()
 local script = G2L["3a"];
-	local button = script.Parent
-	local label = script.Parent.Parent
-	local isRunning = false
-	
-	button.MouseButton1Down:Connect(function()
-		isRunning = not isRunning
-	
-		if isRunning then
-			button.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
-			while isRunning do
-				-- ojts PUT YOUR CODE/SCRIPT HERE
-			end
-			button.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
-		end
-	end)
+    local button = script.Parent
+    local label = script.Parent.Parent
+    local isRunning = false
+    
+    button.MouseButton1Down:Connect(function()
+        isRunning = not isRunning
+    
+        if isRunning then
+            button.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
+            while isRunning do
+                -- ojts PUT YOUR CODE/SCRIPT HERE
+            end
+            button.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+        end
+    end)
 end;
 task.spawn(C_3a);
 -- StarterGui.OJTWare.mainframe.ojtremoteabuse.toggle2.TextButton.LocalScript
 local function C_44()
 local script = G2L["44"];
-	local button = script.Parent
-	local label = script.Parent.Parent
-	local isRunning = false
-	
-	button.MouseButton1Down:Connect(function()
-		isRunning = not isRunning
-	
-		if isRunning then
-			button.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
-			while isRunning do
-				-- ojts PUT YOUR CODE/SCRIPT HERE
-			end
-			button.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
-		end
-	end)
+    local button = script.Parent
+    local label = script.Parent.Parent
+    local isRunning = false
+    
+    button.MouseButton1Down:Connect(function()
+        isRunning = not isRunning
+    
+        if isRunning then
+            button.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
+            while isRunning do
+                -- ojts PUT YOUR CODE/SCRIPT HERE
+            end
+            button.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+        end
+    end)
 end;
 task.spawn(C_44);
 -- StarterGui.OJTWare.mainframe.ojtremoteabuse.toggle3.TextButton.LocalScript
 local function C_4e()
 local script = G2L["4e"];
-	local button = script.Parent
-	local label = script.Parent.Parent
-	local isRunning = false
-	
-	button.MouseButton1Down:Connect(function()
-		isRunning = not isRunning
-	
-		if isRunning then
-			button.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
-			while isRunning do
-				-- ojts PUT YOUR CODE/SCRIPT HERE
-			end
-			button.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
-		end
-	end)
+    local button = script.Parent
+    local label = script.Parent.Parent
+    local isRunning = false
+    
+    button.MouseButton1Down:Connect(function()
+        isRunning = not isRunning
+    
+        if isRunning then
+            button.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
+            while isRunning do
+                -- ojts PUT YOUR CODE/SCRIPT HERE
+            end
+            button.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+        end
+    end)
 end;
 task.spawn(C_4e);
 -- StarterGui.OJTWare.mainframe.ojtremoteabuse.button1.LocalScript
 local function C_57()
 local script = G2L["57"];
-	local test = script.Parent
-	local frame = test.Parent
-	
-	test.MouseButton1Click:Connect(function()
-		-- ojts PUT YOUR CODE/SCRIPT HERE
-	end)
+    local test = script.Parent
+    local frame = test.Parent
+    
+    test.MouseButton1Click:Connect(function()
+        -- ojts PUT YOUR CODE/SCRIPT HERE
+    end)
 end;
 task.spawn(C_57);
 -- StarterGui.OJTWare.mainframe.ojtremoteabuse.button2.LocalScript
 local function C_5b()
 local script = G2L["5b"];
-	local test = script.Parent
-	local frame = test.Parent
-	
-	test.MouseButton1Click:Connect(function()
-		-- ojts PUT YOUR CODE/SCRIPT HERE
-	end)
+    local test = script.Parent
+    local frame = test.Parent
+    
+    test.MouseButton1Click:Connect(function()
+        -- ojts PUT YOUR CODE/SCRIPT HERE
+    end)
 end;
 task.spawn(C_5b);
 -- StarterGui.OJTWare.actualbutton.guilogo.LocalScript
 local function C_60()
 local script = G2L["60"];
-	local frame = script.Parent
-	local tweenService = game:GetService ("TweenService")
-	
-	local info = TweenInfo.new(30, Enum.EasingStyle.Linear, Enum.EasingDirection.Out, -1, false, 0)
-	
-	tweenService:Create(frame, info, {Rotation = 360}) :Play()
+    local frame = script.Parent
+    local tweenService = game:GetService ("TweenService")
+    
+    local info = TweenInfo.new(30, Enum.EasingStyle.Linear, Enum.EasingDirection.Out, -1, false, 0)
+    
+    tweenService:Create(frame, info, {Rotation = 360}) :Play()
 end;
 task.spawn(C_60);
 
