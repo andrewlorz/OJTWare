@@ -1,3 +1,12 @@
+# version 1.4.1 12/16/2026
+
+### • its been a long time
+
+### • updated code to redirect to the new repository
+
+### • support for linux internal executors!!! (i use zorin btw)
+
+
 # version 1.4 7/10/2026
 
 ### • ojt remoteabuse is now pre-release 1.1
