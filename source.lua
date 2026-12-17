@@ -281,7 +281,7 @@ G2L["1f"]["AspectRatio"] = 2.36988;
 G2L["1f"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
 
 
--- StarterGui.OJTWare.mainframe.dual ultima rig
+-- StarterGui.OJTWare.mainframe.placeholderbutton
 G2L["20"] = Instance.new("TextButton", G2L["4"]);
 G2L["20"]["TextWrapped"] = true;
 G2L["20"]["RichText"] = true;
@@ -293,17 +293,17 @@ G2L["20"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["20"]["FontFace"] = Font.new([[rbxasset://fonts/families/Roboto.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["20"]["Size"] = UDim2.new(0.21739, 0, 0.12281, 0);
 G2L["20"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["20"]["Text"] = [[dual solarus rig]];
-G2L["20"]["Name"] = [[dual ultima rig]];
+G2L["20"]["Text"] = [[placeholder]];
+G2L["20"]["Name"] = [[placeholderbutton]];
 G2L["20"]["Position"] = UDim2.new(-0.02261, 0, 0.52105, 0);
 
 
--- StarterGui.OJTWare.mainframe.dual ultima rig.LocalScript
+-- StarterGui.OJTWare.mainframe.placeholderbutton.LocalScript
 G2L["21"] = Instance.new("LocalScript", G2L["20"]);
 
 
 
--- StarterGui.OJTWare.mainframe.dual ultima rig.UIAspectRatioConstraint
+-- StarterGui.OJTWare.mainframe.placeholderbutton.UIAspectRatioConstraint
 G2L["22"] = Instance.new("UIAspectRatioConstraint", G2L["20"]);
 G2L["22"]["AspectRatio"] = 2.36988;
 G2L["22"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
@@ -997,7 +997,28 @@ local script = G2L["7"];
     local frame = test.Parent
     
     test.MouseButton1Click:Connect(function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/ltseverydayyou/Nameless-Admin/main/Source.lua"))()
+        local url = "https://ltseverydayyou.gitlab.io/Nameless-Admin/Source.lua"
+        local cache = "NA-split-gitlab/Source.lua"
+        local ok, source = pcall(game.HttpGet, game, url)
+        local chunk, compileError
+
+        if ok and type(source) == "string" and source ~= "" then
+            chunk, compileError = loadstring(source)
+            if chunk and type(writefile) == "function" then
+                if type(makefolder) == "function" then pcall(makefolder, "NA-split-gitlab") end
+                pcall(writefile, cache, source)
+            end
+        end
+
+        if not chunk and type(readfile) == "function" then
+            local readOk, cached = pcall(readfile, cache)
+            if readOk and type(cached) == "string" and cached ~= "" then
+                chunk, compileError = loadstring(cached)
+            end
+        end
+
+        assert(chunk, compileError or "Nameless Admin loader unavailable and no local cache exists")
+        chunk()
     end)
 end;
 task.spawn(C_7);
@@ -1045,14 +1066,14 @@ local script = G2L["1e"];
     end)
 end;
 task.spawn(C_1e);
--- StarterGui.OJTWare.mainframe.dual ultima rig.LocalScript
+-- StarterGui.OJTWare.mainframe.placeholderbutton.LocalScript
 local function C_21()
 local script = G2L["21"];
     local test = script.Parent
     local frame = test.Parent
     
     test.MouseButton1Click:Connect(function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/BloxinStud10/24-Hours/refs/heads/main/Obfuscations/DualSolarisV2.luau"))()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/BloxinStud10/24-Hours/refs/heads/main/Loadstrings/DualSolarisV2.txt"))()
     end)
 end;
 task.spawn(C_21);
