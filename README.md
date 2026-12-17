@@ -31,7 +31,12 @@
 
 <img width="585" height="304" alt="Desktop Screenshot" src="https://github.com/user-attachments/assets/0e1be9f9-d399-452c-9693-edccfd311e17" />
 
-**Mobile View (Samsung S24)**
+**Linux Port (Zorin OS)**
+
+<img width="585" height="365" alt="Screenshot_2026-12-16_18-43-45" src="https://github.com/user-attachments/assets/d3129c55-4c8f-47ed-96fc-db8e9457d5ee" />
+
+
+**Mobile Port (Samsung S24)**
 
 <img width="585" height="270" alt="Mobile Screenshot (Samsung S24)" src="https://github.com/user-attachments/assets/7c000995-99d3-4fc0-9bc8-94a85fdbe032" />
 
