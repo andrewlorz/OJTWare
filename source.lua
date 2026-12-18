@@ -5,6 +5,8 @@ local G2L = {};
 G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
 G2L["1"]["Name"] = [[OJTWare]];
 G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+G2L["1"]["ResetOnSpawn"] = false;
+G2L["1"]["DisplayOrder"] = 2147483647;
 
 
 -- StarterGui.OJTWare.buttonscript
@@ -48,7 +50,7 @@ G2L["6"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["6"]["FontFace"] = Font.new([[rbxasset://fonts/families/Roboto.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["6"]["Size"] = UDim2.new(0.21739, 0, 0.12281, 0);
 G2L["6"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["6"]["Text"] = [[NA]];
+G2L["6"]["Text"] = [[Nameless Admin]];
 G2L["6"]["Name"] = [[namelessadmin]];
 G2L["6"]["Position"] = UDim2.new(-0.02261, 0, 0.17719, 0);
 
@@ -64,7 +66,7 @@ G2L["8"]["AspectRatio"] = 2.36988;
 G2L["8"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
 
 
--- StarterGui.OJTWare.mainframe.betterspy
+-- StarterGui.OJTWare.mainframe.ketamine
 G2L["9"] = Instance.new("TextButton", G2L["4"]);
 G2L["9"]["TextWrapped"] = true;
 G2L["9"]["RichText"] = true;
@@ -76,17 +78,17 @@ G2L["9"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["9"]["FontFace"] = Font.new([[rbxasset://fonts/families/Roboto.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["9"]["Size"] = UDim2.new(0.21739, 0, 0.12281, 0);
 G2L["9"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["9"]["Text"] = [[BetterSpy]];
-G2L["9"]["Name"] = [[betterspy]];
+G2L["9"]["Text"] = [[Ketamine]];
+G2L["9"]["Name"] = [[ketamine]];
 G2L["9"]["Position"] = UDim2.new(0.23, 0, 0.17719, 0);
 
 
--- StarterGui.OJTWare.mainframe.betterspy.LocalScript
+-- StarterGui.OJTWare.mainframe.ketamine.LocalScript
 G2L["a"] = Instance.new("LocalScript", G2L["9"]);
 
 
 
--- StarterGui.OJTWare.mainframe.betterspy.UIAspectRatioConstraint
+-- StarterGui.OJTWare.mainframe.ketamine.UIAspectRatioConstraint
 G2L["b"] = Instance.new("UIAspectRatioConstraint", G2L["9"]);
 G2L["b"]["AspectRatio"] = 2.36988;
 G2L["b"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
@@ -203,7 +205,7 @@ G2L["17"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["17"]["RichText"] = true;
 G2L["17"]["Size"] = UDim2.new(0.27717, 0, 0.08772, 0);
 G2L["17"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["17"]["Text"] = [[version 1.5]];
+G2L["17"]["Text"] = [[version 1.6]];
 G2L["17"]["Name"] = [[version]];
 G2L["17"]["Position"] = UDim2.new(0.72137, 0, 0.96471, 0);
 
@@ -282,7 +284,7 @@ G2L["1f"]["AspectRatio"] = 2.36988;
 G2L["1f"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
 
 
--- StarterGui.OJTWare.mainframe.placeholderbutton
+-- StarterGui.OJTWare.mainframe.unloadbutton
 G2L["20"] = Instance.new("TextButton", G2L["4"]);
 G2L["20"]["TextWrapped"] = true;
 G2L["20"]["RichText"] = true;
@@ -294,17 +296,17 @@ G2L["20"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["20"]["FontFace"] = Font.new([[rbxasset://fonts/families/Roboto.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["20"]["Size"] = UDim2.new(0.21739, 0, 0.12281, 0);
 G2L["20"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["20"]["Text"] = [[placeholder]];
-G2L["20"]["Name"] = [[placeholderbutton]];
+G2L["20"]["Text"] = [[UNLOAD!!!]];
+G2L["20"]["Name"] = [[unloadbutton]];
 G2L["20"]["Position"] = UDim2.new(-0.02261, 0, 0.52105, 0);
 
 
--- StarterGui.OJTWare.mainframe.placeholderbutton.LocalScript
+-- StarterGui.OJTWare.mainframe.unloadbutton.LocalScript
 G2L["21"] = Instance.new("LocalScript", G2L["20"]);
 
 
 
--- StarterGui.OJTWare.mainframe.placeholderbutton.UIAspectRatioConstraint
+-- StarterGui.OJTWare.mainframe.unloadbutton.UIAspectRatioConstraint
 G2L["22"] = Instance.new("UIAspectRatioConstraint", G2L["20"]);
 G2L["22"]["AspectRatio"] = 2.36988;
 G2L["22"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
@@ -390,7 +392,7 @@ G2L["2b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["2b"]["FontFace"] = Font.new([[rbxasset://fonts/families/Roboto.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["2b"]["Size"] = UDim2.new(0.21739, 0, 0.12281, 0);
 G2L["2b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["2b"]["Text"] = [[ojt remoteabuse]];
+G2L["2b"]["Text"] = [[OJT's remotes]];
 G2L["2b"]["Name"] = [[remoteabusebutton]];
 G2L["2b"]["Position"] = UDim2.new(-0.023, 0, 0.698, 0);
 
@@ -877,34 +879,6 @@ G2L["67"] = Instance.new("UIAspectRatioConstraint", G2L["5e"]);
 G2L["67"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
 
 
--- StarterGui.OJTWare.hidegui
-G2L["68"] = Instance.new("TextButton", G2L["1"]);
-G2L["68"]["TextWrapped"] = true;
-G2L["68"]["RichText"] = true;
-G2L["68"]["BorderSizePixel"] = 5;
-G2L["68"]["TextSize"] = 14;
-G2L["68"]["TextScaled"] = true;
-G2L["68"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["68"]["BackgroundColor3"] = Color3.fromRGB(210, 210, 210);
-G2L["68"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["68"]["ZIndex"] = 19;
-G2L["68"]["BackgroundTransparency"] = 0.8;
-G2L["68"]["Size"] = UDim2.new(0.0183, 0, 0.03259, 0);
-G2L["68"]["BorderColor3"] = Color3.fromRGB(210, 0, 0);
-G2L["68"]["Text"] = [[hide ojt]];
-G2L["68"]["Name"] = [[hidegui]];
-G2L["68"]["Rotation"] = 10;
-G2L["68"]["Position"] = UDim2.new(0.48984, 0, 0.06815, 0);
-
-
--- StarterGui.OJTWare.hidegui.UITextSizeConstraint
-G2L["69"] = Instance.new("UITextSizeConstraint", G2L["68"]);
-G2L["69"]["MaxTextSize"] = 24;
-
-
--- StarterGui.OJTWare.hidegui.UIAspectRatioConstraint
-G2L["6a"] = Instance.new("UIAspectRatioConstraint", G2L["68"]);
-G2L["6a"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
 
 
 -- StarterGui.OJTWare.buttonscript
@@ -935,34 +909,6 @@ local script = G2L["2"];
     
 end;
 task.spawn(C_2);
--- StarterGui.OJTWare.hidescript
-local function C_3()
-local script = G2L["3"];
-    local TweenService = game:GetService("TweenService")
-    local Frame = script.Parent.actualbutton
-    local Button = script.Parent.hidegui
-    local openSize = Frame.Size
-    local closedSize = UDim2.new(openSize.X.Scale, 0, openSize.Y.Scale, 0)
-    local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
-    
-    Frame.Size = closedSize
-    Frame.Visible = true
-    
-    Button.MouseButton1Click:Connect(function()
-        if Frame.Visible then
-            local tween = TweenService:Create(Frame, tweenInfo, {Size = closedSize})
-            tween:Play()
-            tween.Completed:Wait()
-            Frame.Visible = false
-        else
-            Frame.Size = closedSize
-            Frame.Visible = true
-            TweenService:Create(Frame, tweenInfo, {Size = openSize}):Play()
-        end
-    end)
-    
-end;
-task.spawn(C_3);
 -- StarterGui.OJTWare.mainframe.hideremoteabuse
 local function C_5()
 local script = G2L["5"];
@@ -1023,14 +969,14 @@ local script = G2L["7"];
     end)
 end;
 task.spawn(C_7);
--- StarterGui.OJTWare.mainframe.betterspy.LocalScript
+-- StarterGui.OJTWare.mainframe.ketamine.LocalScript
 local function C_a()
 local script = G2L["a"];
     local test = script.Parent
     local frame = test.Parent
     
     test.MouseButton1Click:Connect(function()
-        loadstring(game:HttpGet("https://gist.githubusercontent.com/JustASocial/3a7b34f7a9ab68554ebc9d565e83e73b/raw/5e7e1fb89b811955abc6dd9876919bf7f3086592/BetterSpy.lua"))()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/InfernusScripts/Ketamine/refs/heads/main/Ketamine.lua"))()
     end)
 end;
 task.spawn(C_a);
@@ -1067,14 +1013,25 @@ local script = G2L["1e"];
     end)
 end;
 task.spawn(C_1e);
--- StarterGui.OJTWare.mainframe.placeholderbutton.LocalScript
+-- StarterGui.OJTWare.mainframe.unloadbutton.LocalScript
 local function C_21()
 local script = G2L["21"];
     local test = script.Parent
     local frame = test.Parent
     
     test.MouseButton1Click:Connect(function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/BloxinStud10/24-Hours/refs/heads/main/Loadstrings/DualSolarisV2.txt"))()
+        local player = game.Players.LocalPlayer
+        local playerInterface = player:WaitForChild("PlayerGui")
+
+        local function clearOJTWare()
+            for _, element in pairs(playerInterface:GetChildren()) do
+                if element.Name == "OJTWare" then
+                    element:Destroy()
+                end
+            end
+        end
+
+        clearOJTWare()
     end)
 end;
 task.spawn(C_21);
@@ -1102,7 +1059,7 @@ local script = G2L["3a"];
         if isRunning then
             button.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
             while isRunning do
-                -- ojts PUT YOUR CODE/SCRIPT HERE
+                print("ojts PUT YOUR CODE/SCRIPT HERE")
             end
             button.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
         end
@@ -1122,7 +1079,7 @@ local script = G2L["44"];
         if isRunning then
             button.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
             while isRunning do
-                -- ojts PUT YOUR CODE/SCRIPT HERE
+                print("ojts PUT YOUR CODE/SCRIPT HERE")
             end
             button.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
         end
@@ -1142,7 +1099,7 @@ local script = G2L["4e"];
         if isRunning then
             button.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
             while isRunning do
-                -- ojts PUT YOUR CODE/SCRIPT HERE
+                print("ojts PUT YOUR CODE/SCRIPT HERE")
             end
             button.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
         end
@@ -1156,7 +1113,7 @@ local script = G2L["57"];
     local frame = test.Parent
     
     test.MouseButton1Click:Connect(function()
-        -- ojts PUT YOUR CODE/SCRIPT HERE
+        print("ojts PUT YOUR CODE/SCRIPT HERE")
     end)
 end;
 task.spawn(C_57);
@@ -1167,7 +1124,7 @@ local script = G2L["5b"];
     local frame = test.Parent
     
     test.MouseButton1Click:Connect(function()
-        -- ojts PUT YOUR CODE/SCRIPT HERE
+        print("ojts PUT YOUR CODE/SCRIPT HERE")
     end)
 end;
 task.spawn(C_5b);
