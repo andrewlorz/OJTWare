@@ -19,6 +19,7 @@ G2L["3"]["Name"] = [[hidescript]];
 
 -- StarterGui.OJTWare.mainframe
 G2L["4"] = Instance.new("Frame", G2L["1"]);
+G2L["1"]["DisplayOrder"] = 2147483647
 G2L["4"]["Active"] = true;
 G2L["4"]["ZIndex"] = 19;
 G2L["4"]["BorderSizePixel"] = 20;
@@ -63,7 +64,7 @@ G2L["8"]["AspectRatio"] = 2.36988;
 G2L["8"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
 
 
--- StarterGui.OJTWare.mainframe.cobalt
+-- StarterGui.OJTWare.mainframe.betterspy
 G2L["9"] = Instance.new("TextButton", G2L["4"]);
 G2L["9"]["TextWrapped"] = true;
 G2L["9"]["RichText"] = true;
@@ -75,17 +76,17 @@ G2L["9"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["9"]["FontFace"] = Font.new([[rbxasset://fonts/families/Roboto.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["9"]["Size"] = UDim2.new(0.21739, 0, 0.12281, 0);
 G2L["9"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["9"]["Text"] = [[Cobalt]];
-G2L["9"]["Name"] = [[cobalt]];
+G2L["9"]["Text"] = [[BetterSpy]];
+G2L["9"]["Name"] = [[betterspy]];
 G2L["9"]["Position"] = UDim2.new(0.23, 0, 0.17719, 0);
 
 
--- StarterGui.OJTWare.mainframe.cobalt.LocalScript
+-- StarterGui.OJTWare.mainframe.betterspy.LocalScript
 G2L["a"] = Instance.new("LocalScript", G2L["9"]);
 
 
 
--- StarterGui.OJTWare.mainframe.cobalt.UIAspectRatioConstraint
+-- StarterGui.OJTWare.mainframe.betterspy.UIAspectRatioConstraint
 G2L["b"] = Instance.new("UIAspectRatioConstraint", G2L["9"]);
 G2L["b"]["AspectRatio"] = 2.36988;
 G2L["b"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
@@ -1022,14 +1023,14 @@ local script = G2L["7"];
     end)
 end;
 task.spawn(C_7);
--- StarterGui.OJTWare.mainframe.cobalt.LocalScript
+-- StarterGui.OJTWare.mainframe.betterspy.LocalScript
 local function C_a()
 local script = G2L["a"];
     local test = script.Parent
     local frame = test.Parent
     
     test.MouseButton1Click:Connect(function()
-        loadstring(game:HttpGet("https://pastebin.com/raw/rwuj1KWh"))()
+        loadstring(game:HttpGet("https://gist.githubusercontent.com/JustASocial/3a7b34f7a9ab68554ebc9d565e83e73b/raw/5e7e1fb89b811955abc6dd9876919bf7f3086592/BetterSpy.lua"))()
     end)
 end;
 task.spawn(C_a);
