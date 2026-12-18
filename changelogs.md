@@ -1,4 +1,4 @@
-# version 1.5 12/18/2026
+# version 1.5.1 12/18/2026
 
 • replaced cobalt button with betterspy
 
