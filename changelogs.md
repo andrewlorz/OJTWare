@@ -1,4 +1,6 @@
-# version 1.5.3 12/18/2026
+# version 1.6 12/18/2026
+
+### • added unload button
 
 ### • replaced cobalt button with ketamine
 
@@ -6,7 +8,7 @@
 
 • removed hide ojt button
 
-• made it so that script doesnt disappear after death, will add unload button in the future
+• made it so that script doesnt disappear after death
 
 
 # version 1.5 12/16/2026
