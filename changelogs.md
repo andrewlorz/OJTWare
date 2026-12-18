@@ -1,6 +1,7 @@
-# version 1.5 12/16/2026
+# version 1.5 12/18/2026
 
 • replaced cobalt button with betterspy
+
 • made the gui pop up over anything else
 
 
