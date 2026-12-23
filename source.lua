@@ -325,7 +325,7 @@ G2L["23"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["23"]["FontFace"] = Font.new([[rbxasset://fonts/families/Roboto.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["23"]["Size"] = UDim2.new(0.21739, 0, 0.12281, 0);
 G2L["23"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["23"]["Text"] = [[OJT-Engine]];
+G2L["23"]["Text"] = [[OJT-Engine™]];
 G2L["23"]["Name"] = [[ojtenginegui]];
 G2L["23"]["Position"] = UDim2.new(0.23, 0, 0.52105, 0);
 
